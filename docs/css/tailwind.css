@@ -643,9 +643,6 @@
       background-color: color-mix(in oklab, var(--color-slate-500) 50%, transparent);
     }
   }
-  .bg-subtle {
-    background-color: #f5f5f5;
-  }
   .bg-surface {
     background-color: #f0f0f0;
   }
